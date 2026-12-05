@@ -1,0 +1,18 @@
+# Updatestraat (05-12-2026): open source makkelijk bijwerken. Eén keer per maand komt per soort
+# één PR met alle kleine updates (minor + patch); grote versies (major) komen apart. Bijwerken =
+# de PR nakijken, CI laten draaien, mergen. Niets gaat vanzelf live.
+version: 2
+
+updates:
+
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'monthly'
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: 'build'
+      include: 'scope'
+    groups:
+      actions-klein:
+        update-types: ['minor', 'patch']
