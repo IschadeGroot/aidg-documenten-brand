@@ -21,7 +21,7 @@
  */
 (function () {
   'use strict';
-  var GATEWAY = 'https://privacy.aidg.nl/mistral/v1';
+  var GATEWAY = 'https://privacy.aidg.nl/aidg/v1';
   var PORTAAL = 'https://aidg.nl/portal/office-koppelen.php';
   var TEGOED = 'https://aidg.nl/portal/topup.php';
   var ACCOUNT = 'aidg-office-account'; // {sleutel, email}
